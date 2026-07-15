@@ -1,0 +1,8 @@
+$kind: http-request
+name: http://localhost:8080/tasks
+description: ""
+url: http://localhost:8080/tasks?search=spring
+method: GET
+queryParams:
+  search: spring
+order: 3899068206109513

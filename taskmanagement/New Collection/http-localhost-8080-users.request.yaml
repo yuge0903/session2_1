@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8080/users
+description: ""
+url: http://localhost:8080/users
+method: GET
+order: 1784157432173
